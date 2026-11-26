@@ -1,0 +1,52 @@
+GCT padded comparison: Per_3 padded to degree 4 versus Det_4
+============================================================
+
+Common ambient space:
+  W = C^(4x4), dim W = 16
+  G = GL(W)
+  P_{3,4}(X) = x_44 * Per_3(X_[1:3,1:3])
+  D_4(X) = det_4(X)
+Both are homogeneous degree-4 forms on the same 16-dimensional variable space.
+
+Coordinate-ring grading q=2:
+  Ambient representation Sym^2(Sym^4 W) has the multiplicity-free decomposition
+      S_(8) W + S_(6,2) W + S_(4,4) W.
+  Exact central-isotypic projection norms are:
+                 P_{3,4}       Det_4
+      (8)          4/35          1/14
+      (6,2)       13/21         25/42
+      (4,4)        4/15           1/3
+  All values are positive and each ambient plethysm coefficient is 1.
+  Therefore each of these three irreducibles occurs once in each orbit-closure
+  coordinate ring at coordinate degree q=2. There is no multiplicity gap at q=2.
+
+Coordinate-ring grading q=4:
+  Exact plethysm decomposition of Sym^4(Sym^4 C^16) has 28 constituents:
+      23 with coefficient 1,
+       5 with coefficient 2.
+  The multiplicity-two candidates are:
+      (12,4), (10,6), (10,4,2), (8,6,2), (8,4,4).
+  Dimension check:
+      sum_lambda a_lambda dim S_lambda(C^16)
+      = 9,418,807,306,251
+      = dim Sym^4(Sym^4 C^16).
+
+Important limitation:
+  These five are only ambient plethysm multiplicity-two candidates. We have NOT
+  computed their orbit-coordinate-ring multiplicities for P_{3,4} or Det_4.
+  Each requires a rank computation on the relevant multiplicity space.
+  A GCT multiplicity obstruction requires gamma_lambda(P_{3,4}) >
+  gamma_lambda(Det_4), not merely positive central projection.
+
+Coordinate-ring grading q=3:
+  Sym^3(Sym^4 C^16) is multiplicity-free with 9 constituents:
+    (12), (10,2), (9,3), (8,4), (8,2,2), (7,4,1),
+    (6,6), (6,4,2), (4,4,4).
+  Hence q=3 cannot yield a multiplicity gap with both sides nonzero either.
+
+Next unresolved computation:
+  For q=4, compute the rank on each two-dimensional multiplicity space for
+  lambda in {(12,4),(10,6),(10,4,2),(8,6,2),(8,4,4)}, separately for
+  P_{3,4} and Det_4. A gap gamma_lambda(P_{3,4}) > gamma_lambda(Det_4)
+  would be a genuine small-instance multiplicity obstruction. No such gap
+  has been established by the current calculations.
