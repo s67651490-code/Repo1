@@ -1,0 +1,86 @@
+Exact central-projection norms for n=3, d=5
+==========================================
+
+Setup
+-----
+K = S_3 wr S_5 <= S_15, |K| = 6^5 * 5! = 933120.
+Number of K-double cosets in S_15: 31.
+Sum of the double-coset sizes: 1307674368000 = 15!.
+
+The values below are exact squared norms ||e_lambda t_f||^2 of the
+S_15-central-isotypic projection. They are not, by themselves, multiplicities
+when the plethysm coefficient is 2.
+
+Permanent_3^5
+-------------
+(15,): 5/27027
+(13, 2): 101/30030
+(12, 3): 4831/729729
+(11, 4): 12373/1122660
+(11, 2, 2): 13891/1061424
+(10, 5): 691/51975
+(10, 4, 1): 1759/48600
+(10, 3, 2): 268/8019
+(9, 6): 1478/127575
+(9, 4, 2): 6469/59400
+(9, 2, 2, 2): 1093/74844
+(8, 6, 1): 2581/75600
+(8, 5, 2): 7783/127575
+(8, 4, 3): 947/19440
+(8, 4, 2, 1): 7085/74844
+(8, 3, 2, 2): 509/13860
+(7, 6, 2): 427/11664
+(7, 5, 2, 1): 31/360
+(7, 4, 4): 67/2592
+(7, 4, 3, 1): 613/7560
+(7, 4, 2, 2): 7/135
+(7, 2, 2, 2, 2): 37/7920
+(6, 6, 3): 187/9072
+(6, 5, 2, 2): 1627/40824
+(6, 4, 4, 1): 11/315
+(6, 4, 2, 2, 1): 667/15120
+(5, 5, 3, 1, 1): 19/720
+(5, 4, 4, 2): 617/30240
+Sum: 1
+
+Determinant_3^5
+---------------
+(15,): 1/6006
+(13, 2): 10/3003
+(12, 3): 500/81081
+(11, 4): 10/891
+(11, 2, 2): 205/14742
+(10, 5): 4/297
+(10, 4, 1): 1/27
+(10, 3, 2): 200/6237
+(9, 6): 2/189
+(9, 4, 2): 43/396
+(9, 2, 2, 2): 65/4158
+(8, 6, 1): 1/28
+(8, 5, 2): 4/63
+(8, 4, 3): 5/108
+(8, 4, 2, 1): 625/6237
+(8, 3, 2, 2): 23/693
+(7, 6, 2): 25/756
+(7, 5, 2, 1): 11/126
+(7, 4, 4): 125/4536
+(7, 4, 3, 1): 5/63
+(7, 4, 2, 2): 4/81
+(7, 2, 2, 2, 2): 5/1188
+(6, 6, 3): 5/252
+(6, 5, 2, 2): 5/126
+(6, 4, 4, 1): 20/567
+(6, 4, 2, 2, 1): 11/252
+(5, 5, 3, 1, 1): 1/36
+(5, 4, 4, 2): 11/504
+Sum: 1
+
+Conclusion
+----------
+All 28 Schur constituents have positive central-projection norm for both
+Permanent_3^5 and Determinant_3^5. For the 27 constituents whose plethysm
+coefficient is 1, this certifies occurrence with multiplicity 1 in each
+cyclic GL(9)-module. For lambda=(9,4,2), whose ambient plethysm coefficient
+is 2, positivity certifies rank >= 1 but does not distinguish rank 1 from 2.
+That remaining question requires the 2x2 Gram matrix of the two multiplicity
+components for each polynomial.

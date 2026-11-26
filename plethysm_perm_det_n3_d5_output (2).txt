@@ -1,0 +1,38 @@
+Exact plethysm: Sym^5(Sym^3(C^9)) = s_(5)[s_(3)]
+Total degree: 15; nonzero GL(9) Schur constituents: 28
+Multiplicity histogram: {1: 27, 2: 1}
+Maximum plethysm multiplicity: 2
+Dimension check: 1082239158 = 1082239158 [PASS]
+
+Schur decomposition (lambda: coefficient; dim S_lambda(C^9)):
+  (15,): 1; dim=490314
+  (13, 2): 1; dim=6279120
+  (12, 3): 1; dim=11628000
+  (11, 4): 1; dim=16628040
+  (11, 2, 2): 1; dim=17907120
+  (10, 5): 1; dim=18903456
+  (10, 3, 2): 1; dim=44553600
+  (10, 4, 1): 1; dim=47171124
+  (9, 6): 1; dim=16686384
+  (9, 4, 2): 2; dim=66162096
+  (9, 2, 2, 2): 1; dim=15593760
+  (8, 4, 3): 1; dim=55495440
+  (8, 5, 2): 1; dim=67651584
+  (8, 6, 1): 1; dim=39752856
+  (8, 3, 2, 2): 1; dim=39626496
+  (8, 4, 2, 1): 1; dim=96096000
+  (7, 4, 4): 1; dim=24774750
+  (7, 6, 2): 1; dim=42942900
+  (7, 4, 2, 2): 1; dim=51795744
+  (7, 4, 3, 1): 1; dim=80270190
+  (7, 5, 2, 1): 1; dim=85621536
+  (7, 2, 2, 2, 2): 1; dim=4334148
+  (6, 6, 3): 1; dim=22084920
+  (6, 4, 4, 1): 1; dim=31711680
+  (6, 5, 2, 2): 1; dim=36996960
+  (6, 4, 2, 2, 1): 1; dim=37459422
+  (5, 4, 4, 2): 1; dim=16054038
+  (5, 5, 3, 1, 1): 1; dim=21405384
+
+Conclusion: not multiplicity-free; the unique coefficient > 1 is
+  (9, 4, 2): 2
