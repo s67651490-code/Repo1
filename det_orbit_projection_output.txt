@@ -1,0 +1,36 @@
+
+Permanent: K\S_9/K double-coset data
+  size=  1296, raw_overlap= 46656, normalized_overlap=1
+  size= 34992, raw_overlap=  5184, normalized_overlap=1/9
+  size= 46656, raw_overlap=   144, normalized_overlap=1/324
+  size= 69984, raw_overlap=   576, normalized_overlap=1/81
+  size=209952, raw_overlap=   576, normalized_overlap=1/81
+Permanent: Schur projection results
+  (9,): dim[lambda]=1, weighted_sum=409826304, ||e_lambda t||^2=61/2520
+  (7, 2): dim[lambda]=27, weighted_sum=132129792, ||e_lambda t||^2=59/280
+  (6, 3): dim[lambda]=48, weighted_sum=91072512, ||e_lambda t||^2=244/945
+  (5, 2, 2): dim[lambda]=120, weighted_sum=40684032, ||e_lambda t||^2=109/378
+  (4, 4, 1): dim[lambda]=84, weighted_sum=44043264, ||e_lambda t||^2=59/270
+  Sum of squared projection norms = 1
+
+Determinant: K\S_9/K double-coset data
+  size=  1296, raw_overlap= 46656, normalized_overlap=1
+  size= 34992, raw_overlap=  5184, normalized_overlap=1/9
+  size= 46656, raw_overlap=     0, normalized_overlap=0
+  size= 69984, raw_overlap=   576, normalized_overlap=1/81
+  size=209952, raw_overlap=   576, normalized_overlap=1/81
+Determinant: Schur projection results
+  (9,): dim[lambda]=1, weighted_sum=403107840, ||e_lambda t||^2=1/42
+  (7, 2): dim[lambda]=27, weighted_sum=134369280, ||e_lambda t||^2=3/14
+  (6, 3): dim[lambda]=48, weighted_sum=89579520, ||e_lambda t||^2=16/63
+  (5, 2, 2): dim[lambda]=120, weighted_sum=40310784, ||e_lambda t||^2=2/7
+  (4, 4, 1): dim[lambda]=84, weighted_sum=44789760, ||e_lambda t||^2=2/9
+  Sum of squared projection norms = 1
+
+Comparison of degree-3 coordinate-ring multiplicities:
+  (9,): gamma=1, delta=1
+  (7, 2): gamma=1, delta=1
+  (6, 3): gamma=1, delta=1
+  (5, 2, 2): gamma=1, delta=1
+  (4, 4, 1): gamma=1, delta=1
+No multiplicity obstruction occurs among these five candidates.

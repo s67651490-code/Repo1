@@ -1,0 +1,48 @@
+Plethysm decomposition: s_(4)[s_(3)]
+  (12,): coefficient=1, dim S_lambda(C^9)=125970
+  (10, 2): coefficient=1, dim S_lambda(C^9)=1288872
+  (9, 3): coefficient=1, dim S_lambda(C^9)=2042040
+  (8, 4): coefficient=1, dim S_lambda(C^9)=2359500
+  (8, 2, 2): coefficient=1, dim S_lambda(C^9)=2690688
+  (7, 4, 1): coefficient=1, dim S_lambda(C^9)=5285280
+  (7, 3, 2): coefficient=1, dim S_lambda(C^9)=5255250
+  (6, 6): coefficient=1, dim S_lambda(C^9)=736164
+  (6, 4, 2): coefficient=1, dim S_lambda(C^9)=5351346
+  (6, 2, 2, 2): coefficient=1, dim S_lambda(C^9)=1471470
+  (5, 4, 2, 1): coefficient=1, dim S_lambda(C^9)=4954950
+  (4, 4, 4): coefficient=1, dim S_lambda(C^9)=457380
+Dimension check: sum=32018910, ambient=32018910 [PASS]
+K-double cosets: 12; total sizes=479001600 = 12! [PASS]
+
+Projection norms (exact):
+  (12,): Perm=79/34650, Det=1/462
+  (10, 2): Perm=71/2310, Det=12/385
+  (9, 3): Perm=23/450, Det=4/81
+  (8, 4): Perm=221/3402, Det=25/378
+  (8, 2, 2): Perm=98/1215, Det=34/405
+  (7, 4, 1): Perm=6992/42525, Det=32/189
+  (7, 3, 2): Perm=13/81, Det=25/162
+  (6, 6): Perm=58/2835, Det=2/105
+  (6, 4, 2): Perm=73/420, Det=6/35
+  (6, 2, 2, 2): Perm=25/486, Det=4/81
+  (5, 4, 2, 1): Perm=59/324, Det=5/27
+  (4, 4, 4): Perm=71/4050, Det=1/54
+
+Sum of projection norms:
+  Perm: 1
+  Det:  1
+
+Degree-4 orbit-coordinate-ring multiplicities:
+  (12,): gamma=1, delta=1
+  (10, 2): gamma=1, delta=1
+  (9, 3): gamma=1, delta=1
+  (8, 4): gamma=1, delta=1
+  (8, 2, 2): gamma=1, delta=1
+  (7, 4, 1): gamma=1, delta=1
+  (7, 3, 2): gamma=1, delta=1
+  (6, 6): gamma=1, delta=1
+  (6, 4, 2): gamma=1, delta=1
+  (6, 2, 2, 2): gamma=1, delta=1
+  (5, 4, 2, 1): gamma=1, delta=1
+  (4, 4, 4): gamma=1, delta=1
+Conclusion: all 12 candidates occur for both degree-4 orbit closures; no multiplicity gap among these candidates at n=3, d=4.
